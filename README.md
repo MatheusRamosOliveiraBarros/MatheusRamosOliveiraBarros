@@ -13,7 +13,6 @@ Trabalho com vendas e desenvolvo ferramentas para o que vejo faltar no dia a dia
 | Projeto | O que é | Tecnologias |
 |---|---|---|
 | [TrabalhoMobile](https://github.com/MatheusRamosOliveiraBarros/TrabalhoMobile) | App Android de hidratação, com meta diária calculada pelo peso e plano por horário | Kotlin, Android |
-| [Projects](https://github.com/MatheusRamosOliveiraBarros/Projects) | Sistema desktop de estoque de comidas e bebidas, feito em equipe na faculdade | Java, Swing, MySQL |
 | [aula](https://github.com/MatheusRamosOliveiraBarros/aula) | Servidor HTTP simples, sem frameworks | Java |
 | [exercises](https://github.com/MatheusRamosOliveiraBarros/exercises) | Exercícios de lógica e fundamentos | Java |
 
