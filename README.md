@@ -1,46 +1,35 @@
-<p align="center" style="font-size: 24px;">
-  My name is Matheus Ramos! 👻
-</p>
+# Olá, eu sou o Matheus Ramos
 
-<p align="center">
-  ✅Contact Me✅
-</p>
+**Corretor de Imóveis em Florianópolis e São José | Graduado em Análise e Desenvolvimento de Sistemas (UNISUL)**
 
-<p align="center">
-  <a href="https://wa.me/+554896192999">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
-  </a>
-  <a href="https://www.linkedin.com/in/matheus-ramos-074615322/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:Matheusramosob@gmail.com?subject=CONTACT%20BY%20GITHUB%20-%20HELLO%20MATHEUS&body=Olá%20Matheus,%20tudo%20bem?">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-  <a href="https://www.instagram.com/_.matheusramos/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-</p>
+Trabalho com vendas e desenvolvo ferramentas para o que vejo faltar no dia a dia de quem vende. Meu interesse está no encontro das duas áreas: atendimento, processos comerciais e automação.
 
-<p align="center" style="font-size: 20px;">
-  Who is Matheus Ramos?
-</p>
+## O que estou construindo
 
-<p align="center" style="font-size: 14px; margin-bottom: 39px;">
-  I am an Information Technology enthusiast with a strong desire to learn and grow in the field. I am currently seeking an internship opportunity that will allow me to apply my knowledge in a real work environment and enhance my skills. Although I have not yet completed my degree, I am committed to dedicating myself and contributing significantly to your company.
-</p>
+**Fila de mensagens** é um CRM próprio, criado a partir da minha rotina como corretor. Ele organiza o follow-up para que nenhum contato fique sem retorno.
 
-<!-- Increased font size for "Technologies I Use" and reduced margin -->
-<p align="center" style="font-size: 20px; margin-bottom: 1px;">
-  Technologies I Use
-</p>
+## Projetos
 
-<p align="center">
-  <a href="https://github.com/MatheusRamosOliveiraBarros">
-    <img height="180" width="300" src="https://github-readme-stats.vercel.app/api/top-langs?username=MatheusRamosOliveiraBarros&layout=compact&langs_count=8&theme=dark" alt="Top Languages">
-  </a>
-</p>
+| Projeto | O que é | Tecnologias |
+|---|---|---|
+| [TrabalhoMobile](https://github.com/MatheusRamosOliveiraBarros/TrabalhoMobile) | App Android de hidratação, com meta diária calculada pelo peso e plano por horário | Kotlin, Android |
+| [Projects](https://github.com/MatheusRamosOliveiraBarros/Projects) | Sistema desktop de estoque de comidas e bebidas, feito em equipe na faculdade | Java, Swing, MySQL |
+| [aula](https://github.com/MatheusRamosOliveiraBarros/aula) | Servidor HTTP simples, sem frameworks | Java |
+| [exercises](https://github.com/MatheusRamosOliveiraBarros/exercises) | Exercícios de lógica e fundamentos | Java |
 
-<!-- Centralize GIF at the end -->
-<p align="center">
-  <img src="https://media1.tenor.com/m/rkY5QA5c3VAAAAAC/gato-digitando.gif" alt="Gato Digitando" width="225">
+## Tecnologias
 
+![Java](https://img.shields.io/badge/Java-1c2b45?style=flat-square)
+![Kotlin](https://img.shields.io/badge/Kotlin-1c2b45?style=flat-square)
+![Android](https://img.shields.io/badge/Android-1c2b45?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-1c2b45?style=flat-square)
+![Git](https://img.shields.io/badge/Git-1c2b45?style=flat-square)
+
+## Formação
+
+- Análise e Desenvolvimento de Sistemas, UNISUL (2023 a 2025)
+- Network Defense, Cisco (2025)
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/matheus-ramos-074615322/) · [E-mail](mailto:matheusramosob@gmail.com) · [Instagram](https://www.instagram.com/matheusramosimoveis/)
